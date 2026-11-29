@@ -1,1 +1,2 @@
 legal/*.html text eol=lf
+legal/versions/**/*.html text eol=lf
